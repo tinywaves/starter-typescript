@@ -66,7 +66,7 @@
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
-    "@dhzh/eslint-config": "^4.0.1",
+    "@dhzh/eslint-config": "^4.0.2",
     "@j178/prek": "^0.6.1",
     "@types/node": "^26.6.11",
     "@vitest/coverage-v8": "^5.1.2",
